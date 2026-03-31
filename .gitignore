@@ -202,7 +202,7 @@ Temporary Items/
 # If you do keep a blank `.gitkeep` file, then add: 
 # !.gitkeep  
 # under that folder’s section.
-
+data/raw/creditcard.csv
 # ──────────────────────────────────────────────────────────────────────────────
 # 9) Finally, any “catch-all” you deem necessary:
 # ──────────────────────────────────────────────────────────────────────────────
